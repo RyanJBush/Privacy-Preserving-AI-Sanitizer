@@ -1,0 +1,3909 @@
+{
+  "benign": {
+    "benign_characters_removed": 0,
+    "replacements_touching_benign": 0,
+    "replacements_touching_no_gold": 0
+  },
+  "coverage": {
+    "overall": {
+      "coverage_rate": 0.9051724137931034,
+      "full": 105,
+      "gold": 116,
+      "partial": 0,
+      "untouched": 11
+    },
+    "per_type": {
+      "CUSTOMER_ID": {
+        "coverage_rate": 1.0,
+        "full": 36,
+        "gold": 36,
+        "partial": 0,
+        "untouched": 0
+      },
+      "EMAIL_ADDRESS": {
+        "coverage_rate": 0.75,
+        "full": 33,
+        "gold": 44,
+        "partial": 0,
+        "untouched": 11
+      },
+      "PHONE_NUMBER": {
+        "coverage_rate": 1.0,
+        "full": 36,
+        "gold": 36,
+        "partial": 0,
+        "untouched": 0
+      }
+    }
+  },
+  "examples": [
+    {
+      "applied": [
+        {
+          "end": 42,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "score": 1.0,
+          "start": 22,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 61,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "score": 1.0,
+          "start": 50,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 42,
+          "entity_type": "EMAIL_ADDRESS",
+          "score": 1.0,
+          "start": 22
+        },
+        {
+          "end": 61,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 50
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 42,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "start": 22
+        },
+        {
+          "coverage": "full",
+          "end": 61,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "start": 50
+        }
+      ],
+      "id": "extension-100",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 66,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "score": 1.0,
+          "start": 55,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 66,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 55
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "untouched",
+          "end": 47,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "FN",
+          "start": 22
+        },
+        {
+          "coverage": "full",
+          "end": 66,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "start": 55
+        }
+      ],
+      "id": "extension-101",
+      "matches_expected_sanitized": false,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 45,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "score": 1.0,
+          "start": 22,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 64,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "score": 1.0,
+          "start": 53,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 45,
+          "entity_type": "EMAIL_ADDRESS",
+          "score": 1.0,
+          "start": 22
+        },
+        {
+          "end": 33,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 22
+        },
+        {
+          "end": 64,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 53
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 45,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "start": 22
+        },
+        {
+          "coverage": "full",
+          "end": 64,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "start": 53
+        }
+      ],
+      "id": "extension-102",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 44,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "score": 1.0,
+          "start": 22,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 63,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "score": 1.0,
+          "start": 52,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 44,
+          "entity_type": "EMAIL_ADDRESS",
+          "score": 1.0,
+          "start": 22
+        },
+        {
+          "end": 63,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 52
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 44,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "start": 22
+        },
+        {
+          "coverage": "full",
+          "end": 63,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "start": 52
+        }
+      ],
+      "id": "extension-103",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 30,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "score": 0.4,
+          "start": 16,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 30,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.4,
+          "start": 16
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 30,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "start": 16
+        }
+      ],
+      "id": "extension-104",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 30,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "score": 0.4,
+          "start": 16,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 30,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.4,
+          "start": 16
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 30,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "start": 16
+        }
+      ],
+      "id": "extension-105",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 30,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "score": 0.4,
+          "start": 16,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 30,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.4,
+          "start": 16
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 30,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "start": 16
+        }
+      ],
+      "id": "extension-106",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 30,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "score": 0.4,
+          "start": 16,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 30,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.4,
+          "start": 16
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 30,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "start": 16
+        }
+      ],
+      "id": "extension-107",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 28,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "score": 1.0,
+          "start": 17,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 59,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "score": 1.0,
+          "start": 39,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 28,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 17
+        },
+        {
+          "end": 59,
+          "entity_type": "EMAIL_ADDRESS",
+          "score": 1.0,
+          "start": 39
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 28,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "start": 17
+        },
+        {
+          "coverage": "full",
+          "end": 59,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "start": 39
+        }
+      ],
+      "id": "extension-108",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 28,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "score": 1.0,
+          "start": 17,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 28,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 17
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 28,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "start": 17
+        },
+        {
+          "coverage": "untouched",
+          "end": 64,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "FN",
+          "start": 39
+        }
+      ],
+      "id": "extension-109",
+      "matches_expected_sanitized": false,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 28,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "score": 1.0,
+          "start": 17,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 62,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "score": 1.0,
+          "start": 39,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 28,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 17
+        },
+        {
+          "end": 62,
+          "entity_type": "EMAIL_ADDRESS",
+          "score": 1.0,
+          "start": 39
+        },
+        {
+          "end": 50,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 39
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 28,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "start": 17
+        },
+        {
+          "coverage": "full",
+          "end": 62,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "start": 39
+        }
+      ],
+      "id": "extension-110",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 28,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "score": 1.0,
+          "start": 17,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 61,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "score": 1.0,
+          "start": 39,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 28,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 17
+        },
+        {
+          "end": 61,
+          "entity_type": "EMAIL_ADDRESS",
+          "score": 1.0,
+          "start": 39
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 28,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "start": 17
+        },
+        {
+          "coverage": "full",
+          "end": 61,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "start": 39
+        }
+      ],
+      "id": "extension-111",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 28,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "score": 1.0,
+          "start": 17,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 52,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "score": 0.75,
+          "start": 38,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 82,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "score": 1.0,
+          "start": 62,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 28,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 17
+        },
+        {
+          "end": 82,
+          "entity_type": "EMAIL_ADDRESS",
+          "score": 1.0,
+          "start": 62
+        },
+        {
+          "end": 52,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.75,
+          "start": 38
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 28,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "start": 17
+        },
+        {
+          "coverage": "full",
+          "end": 52,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "start": 38
+        },
+        {
+          "coverage": "full",
+          "end": 82,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "start": 62
+        }
+      ],
+      "id": "extension-112",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 28,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "score": 1.0,
+          "start": 17,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 52,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "score": 0.75,
+          "start": 38,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 28,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 17
+        },
+        {
+          "end": 52,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.75,
+          "start": 38
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 28,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "start": 17
+        },
+        {
+          "coverage": "full",
+          "end": 52,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "start": 38
+        },
+        {
+          "coverage": "untouched",
+          "end": 87,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "FN",
+          "start": 62
+        }
+      ],
+      "id": "extension-113",
+      "matches_expected_sanitized": false,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 28,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "score": 1.0,
+          "start": 17,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 52,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "score": 0.75,
+          "start": 38,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 85,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "score": 1.0,
+          "start": 62,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 28,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 17
+        },
+        {
+          "end": 85,
+          "entity_type": "EMAIL_ADDRESS",
+          "score": 1.0,
+          "start": 62
+        },
+        {
+          "end": 73,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 62
+        },
+        {
+          "end": 52,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.75,
+          "start": 38
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 28,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "start": 17
+        },
+        {
+          "coverage": "full",
+          "end": 52,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "start": 38
+        },
+        {
+          "coverage": "full",
+          "end": 85,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "start": 62
+        }
+      ],
+      "id": "extension-114",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 28,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "score": 1.0,
+          "start": 17,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 52,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "score": 0.75,
+          "start": 38,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 84,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "score": 1.0,
+          "start": 62,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 28,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 17
+        },
+        {
+          "end": 84,
+          "entity_type": "EMAIL_ADDRESS",
+          "score": 1.0,
+          "start": 62
+        },
+        {
+          "end": 52,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.75,
+          "start": 38
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 28,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "start": 17
+        },
+        {
+          "coverage": "full",
+          "end": 52,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "start": 38
+        },
+        {
+          "coverage": "full",
+          "end": 84,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "start": 62
+        }
+      ],
+      "id": "extension-115",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 17,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "score": 1.0,
+          "start": 6,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 44,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "score": 1.0,
+          "start": 24,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 62,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "score": 0.4,
+          "start": 48,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 17,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 6
+        },
+        {
+          "end": 44,
+          "entity_type": "EMAIL_ADDRESS",
+          "score": 1.0,
+          "start": 24
+        },
+        {
+          "end": 62,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.4,
+          "start": 48
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 17,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "start": 6
+        },
+        {
+          "coverage": "full",
+          "end": 44,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "start": 24
+        },
+        {
+          "coverage": "full",
+          "end": 62,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "start": 48
+        }
+      ],
+      "id": "extension-116",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 17,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "score": 1.0,
+          "start": 6,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 67,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "score": 0.4,
+          "start": 53,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 17,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 6
+        },
+        {
+          "end": 67,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.4,
+          "start": 53
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 17,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "start": 6
+        },
+        {
+          "coverage": "untouched",
+          "end": 49,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "FN",
+          "start": 24
+        },
+        {
+          "coverage": "full",
+          "end": 67,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "start": 53
+        }
+      ],
+      "id": "extension-117",
+      "matches_expected_sanitized": false,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 17,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "score": 1.0,
+          "start": 6,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 47,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "score": 1.0,
+          "start": 24,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 65,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "score": 0.4,
+          "start": 51,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 17,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 6
+        },
+        {
+          "end": 47,
+          "entity_type": "EMAIL_ADDRESS",
+          "score": 1.0,
+          "start": 24
+        },
+        {
+          "end": 35,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 24
+        },
+        {
+          "end": 65,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.4,
+          "start": 51
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 17,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "start": 6
+        },
+        {
+          "coverage": "full",
+          "end": 47,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "start": 24
+        },
+        {
+          "coverage": "full",
+          "end": 65,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "start": 51
+        }
+      ],
+      "id": "extension-118",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 17,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "score": 1.0,
+          "start": 6,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 46,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "score": 1.0,
+          "start": 24,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 64,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "score": 0.4,
+          "start": 50,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 17,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 6
+        },
+        {
+          "end": 46,
+          "entity_type": "EMAIL_ADDRESS",
+          "score": 1.0,
+          "start": 24
+        },
+        {
+          "end": 64,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.4,
+          "start": 50
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 17,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "start": 6
+        },
+        {
+          "coverage": "full",
+          "end": 46,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "start": 24
+        },
+        {
+          "coverage": "full",
+          "end": 64,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "start": 50
+        }
+      ],
+      "id": "extension-119",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 23,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "score": 0.75,
+          "start": 9,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 57,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "score": 1.0,
+          "start": 37,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 57,
+          "entity_type": "EMAIL_ADDRESS",
+          "score": 1.0,
+          "start": 37
+        },
+        {
+          "end": 23,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.75,
+          "start": 9
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 23,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "start": 9
+        },
+        {
+          "coverage": "full",
+          "end": 57,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "start": 37
+        }
+      ],
+      "id": "extension-120",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 23,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "score": 0.75,
+          "start": 9,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 23,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.75,
+          "start": 9
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 23,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "start": 9
+        },
+        {
+          "coverage": "untouched",
+          "end": 62,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "FN",
+          "start": 37
+        }
+      ],
+      "id": "extension-121",
+      "matches_expected_sanitized": false,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 23,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "score": 0.75,
+          "start": 9,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 60,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "score": 1.0,
+          "start": 37,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 60,
+          "entity_type": "EMAIL_ADDRESS",
+          "score": 1.0,
+          "start": 37
+        },
+        {
+          "end": 48,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 37
+        },
+        {
+          "end": 23,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.75,
+          "start": 9
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 23,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "start": 9
+        },
+        {
+          "coverage": "full",
+          "end": 60,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "start": 37
+        }
+      ],
+      "id": "extension-122",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 23,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "score": 0.75,
+          "start": 9,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 59,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "score": 1.0,
+          "start": 37,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 59,
+          "entity_type": "EMAIL_ADDRESS",
+          "score": 1.0,
+          "start": 37
+        },
+        {
+          "end": 23,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.75,
+          "start": 9
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 23,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "start": 9
+        },
+        {
+          "coverage": "full",
+          "end": 59,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "start": 37
+        }
+      ],
+      "id": "extension-123",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 27,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "score": 0.75,
+          "start": 13,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 67,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "score": 0.4,
+          "start": 53,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 27,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.75,
+          "start": 13
+        },
+        {
+          "end": 67,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.4,
+          "start": 53
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 27,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "start": 13
+        },
+        {
+          "coverage": "full",
+          "end": 67,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "start": 53
+        }
+      ],
+      "id": "extension-124",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 27,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "score": 0.75,
+          "start": 13,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 67,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "score": 0.4,
+          "start": 53,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 27,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.75,
+          "start": 13
+        },
+        {
+          "end": 67,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.4,
+          "start": 53
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 27,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "start": 13
+        },
+        {
+          "coverage": "full",
+          "end": 67,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "start": 53
+        }
+      ],
+      "id": "extension-125",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 27,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "score": 0.75,
+          "start": 13,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 67,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "score": 0.4,
+          "start": 53,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 27,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.75,
+          "start": 13
+        },
+        {
+          "end": 67,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.4,
+          "start": 53
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 27,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "start": 13
+        },
+        {
+          "coverage": "full",
+          "end": 67,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "start": 53
+        }
+      ],
+      "id": "extension-126",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 27,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "score": 0.75,
+          "start": 13,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 67,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "score": 0.4,
+          "start": 53,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 27,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.75,
+          "start": 13
+        },
+        {
+          "end": 67,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.4,
+          "start": 53
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 27,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "start": 13
+        },
+        {
+          "coverage": "full",
+          "end": 67,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "start": 53
+        }
+      ],
+      "id": "extension-127",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 25,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "score": 1.0,
+          "start": 14,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 25,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 14
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 25,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "start": 14
+        }
+      ],
+      "id": "extension-128",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 25,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "score": 1.0,
+          "start": 14,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 25,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 14
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 25,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "start": 14
+        }
+      ],
+      "id": "extension-129",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 25,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "score": 1.0,
+          "start": 14,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 25,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 14
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 25,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "start": 14
+        }
+      ],
+      "id": "extension-130",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 25,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "score": 1.0,
+          "start": 14,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 25,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 14
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 25,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "start": 14
+        }
+      ],
+      "id": "extension-131",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 31,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "score": 1.0,
+          "start": 11,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 31,
+          "entity_type": "EMAIL_ADDRESS",
+          "score": 1.0,
+          "start": 11
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 31,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "start": 11
+        }
+      ],
+      "id": "extension-132",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "untouched",
+          "end": 36,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "FN",
+          "start": 11
+        }
+      ],
+      "id": "extension-133",
+      "matches_expected_sanitized": false,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 34,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "score": 1.0,
+          "start": 11,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 34,
+          "entity_type": "EMAIL_ADDRESS",
+          "score": 1.0,
+          "start": 11
+        },
+        {
+          "end": 22,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 11
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 34,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "start": 11
+        }
+      ],
+      "id": "extension-134",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 33,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "score": 1.0,
+          "start": 11,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 33,
+          "entity_type": "EMAIL_ADDRESS",
+          "score": 1.0,
+          "start": 11
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 33,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "start": 11
+        }
+      ],
+      "id": "extension-135",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 29,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "score": 1.0,
+          "start": 9,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 54,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "score": 1.0,
+          "start": 43,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 29,
+          "entity_type": "EMAIL_ADDRESS",
+          "score": 1.0,
+          "start": 9
+        },
+        {
+          "end": 54,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 43
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 29,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "start": 9
+        },
+        {
+          "coverage": "full",
+          "end": 54,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "start": 43
+        }
+      ],
+      "id": "extension-136",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 59,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "score": 1.0,
+          "start": 48,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 59,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 48
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "untouched",
+          "end": 34,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "FN",
+          "start": 9
+        },
+        {
+          "coverage": "full",
+          "end": 59,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "start": 48
+        }
+      ],
+      "id": "extension-137",
+      "matches_expected_sanitized": false,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 32,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "score": 1.0,
+          "start": 9,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 57,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "score": 1.0,
+          "start": 46,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 32,
+          "entity_type": "EMAIL_ADDRESS",
+          "score": 1.0,
+          "start": 9
+        },
+        {
+          "end": 20,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 9
+        },
+        {
+          "end": 57,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 46
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 32,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "start": 9
+        },
+        {
+          "coverage": "full",
+          "end": 57,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "start": 46
+        }
+      ],
+      "id": "extension-138",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 31,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "score": 1.0,
+          "start": 9,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 56,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "score": 1.0,
+          "start": 45,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 31,
+          "entity_type": "EMAIL_ADDRESS",
+          "score": 1.0,
+          "start": 9
+        },
+        {
+          "end": 56,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 45
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 31,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "start": 9
+        },
+        {
+          "coverage": "full",
+          "end": 56,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "start": 45
+        }
+      ],
+      "id": "extension-139",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 41,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "score": 1.0,
+          "start": 21,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 41,
+          "entity_type": "EMAIL_ADDRESS",
+          "score": 1.0,
+          "start": 21
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 41,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "start": 21
+        }
+      ],
+      "id": "extension-140",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "untouched",
+          "end": 46,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "FN",
+          "start": 21
+        }
+      ],
+      "id": "extension-141",
+      "matches_expected_sanitized": false,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 44,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "score": 1.0,
+          "start": 21,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 44,
+          "entity_type": "EMAIL_ADDRESS",
+          "score": 1.0,
+          "start": 21
+        },
+        {
+          "end": 32,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 21
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 44,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "start": 21
+        }
+      ],
+      "id": "extension-142",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 43,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "score": 1.0,
+          "start": 21,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 43,
+          "entity_type": "EMAIL_ADDRESS",
+          "score": 1.0,
+          "start": 21
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 43,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "start": 21
+        }
+      ],
+      "id": "extension-143",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 31,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "score": 0.4,
+          "start": 17,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 31,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.4,
+          "start": 17
+        },
+        {
+          "end": 51,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.4,
+          "start": 39
+        }
+      ],
+      "dropped_by_scope": 1,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 31,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "start": 17
+        }
+      ],
+      "id": "extension-144",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 31,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "score": 0.4,
+          "start": 17,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 31,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.4,
+          "start": 17
+        },
+        {
+          "end": 51,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.4,
+          "start": 39
+        }
+      ],
+      "dropped_by_scope": 1,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 31,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "start": 17
+        }
+      ],
+      "id": "extension-145",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 31,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "score": 0.4,
+          "start": 17,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 31,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.4,
+          "start": 17
+        },
+        {
+          "end": 51,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.4,
+          "start": 39
+        }
+      ],
+      "dropped_by_scope": 1,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 31,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "start": 17
+        }
+      ],
+      "id": "extension-146",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 31,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "score": 0.4,
+          "start": 17,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 31,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.4,
+          "start": 17
+        },
+        {
+          "end": 51,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.4,
+          "start": 39
+        }
+      ],
+      "dropped_by_scope": 1,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 31,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "start": 17
+        }
+      ],
+      "id": "extension-147",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 23,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "score": 1.0,
+          "start": 12,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 53,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "score": 1.0,
+          "start": 33,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 23,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 12
+        },
+        {
+          "end": 53,
+          "entity_type": "EMAIL_ADDRESS",
+          "score": 1.0,
+          "start": 33
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 23,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "start": 12
+        },
+        {
+          "coverage": "full",
+          "end": 53,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "start": 33
+        }
+      ],
+      "id": "extension-148",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 23,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "score": 1.0,
+          "start": 12,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 23,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 12
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 23,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "start": 12
+        },
+        {
+          "coverage": "untouched",
+          "end": 58,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "FN",
+          "start": 33
+        }
+      ],
+      "id": "extension-149",
+      "matches_expected_sanitized": false,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 23,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "score": 1.0,
+          "start": 12,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 56,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "score": 1.0,
+          "start": 33,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 23,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 12
+        },
+        {
+          "end": 56,
+          "entity_type": "EMAIL_ADDRESS",
+          "score": 1.0,
+          "start": 33
+        },
+        {
+          "end": 44,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 33
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 23,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "start": 12
+        },
+        {
+          "coverage": "full",
+          "end": 56,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "start": 33
+        }
+      ],
+      "id": "extension-150",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 23,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "score": 1.0,
+          "start": 12,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 55,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "score": 1.0,
+          "start": 33,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 23,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 12
+        },
+        {
+          "end": 55,
+          "entity_type": "EMAIL_ADDRESS",
+          "score": 1.0,
+          "start": 33
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 23,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "start": 12
+        },
+        {
+          "coverage": "full",
+          "end": 55,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "start": 33
+        }
+      ],
+      "id": "extension-151",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 30,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "score": 1.0,
+          "start": 19,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 56,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "score": 0.4,
+          "start": 42,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 30,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 19
+        },
+        {
+          "end": 56,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.4,
+          "start": 42
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 30,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "start": 19
+        },
+        {
+          "coverage": "full",
+          "end": 56,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "start": 42
+        }
+      ],
+      "id": "extension-152",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 30,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "score": 1.0,
+          "start": 19,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 56,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "score": 0.4,
+          "start": 42,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 30,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 19
+        },
+        {
+          "end": 56,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.4,
+          "start": 42
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 30,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "start": 19
+        },
+        {
+          "coverage": "full",
+          "end": 56,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "start": 42
+        }
+      ],
+      "id": "extension-153",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 30,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "score": 1.0,
+          "start": 19,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 56,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "score": 0.4,
+          "start": 42,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 30,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 19
+        },
+        {
+          "end": 56,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.4,
+          "start": 42
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 30,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "start": 19
+        },
+        {
+          "coverage": "full",
+          "end": 56,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "start": 42
+        }
+      ],
+      "id": "extension-154",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 30,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "score": 1.0,
+          "start": 19,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 56,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "score": 0.4,
+          "start": 42,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 30,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 19
+        },
+        {
+          "end": 56,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.4,
+          "start": 42
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 30,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "start": 19
+        },
+        {
+          "coverage": "full",
+          "end": 56,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "start": 42
+        }
+      ],
+      "id": "extension-155",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 38,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "score": 1.0,
+          "start": 18,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 38,
+          "entity_type": "EMAIL_ADDRESS",
+          "score": 1.0,
+          "start": 18
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 38,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "start": 18
+        }
+      ],
+      "id": "extension-156",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "untouched",
+          "end": 43,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "FN",
+          "start": 18
+        }
+      ],
+      "id": "extension-157",
+      "matches_expected_sanitized": false,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 41,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "score": 1.0,
+          "start": 18,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 41,
+          "entity_type": "EMAIL_ADDRESS",
+          "score": 1.0,
+          "start": 18
+        },
+        {
+          "end": 29,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 18
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 41,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "start": 18
+        }
+      ],
+      "id": "extension-158",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 40,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "score": 1.0,
+          "start": 18,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 40,
+          "entity_type": "EMAIL_ADDRESS",
+          "score": 1.0,
+          "start": 18
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 40,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "start": 18
+        }
+      ],
+      "id": "extension-159",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 15,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "score": 0.4,
+          "start": 1,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 28,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "score": 1.0,
+          "start": 17,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 50,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "score": 1.0,
+          "start": 30,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 28,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 17
+        },
+        {
+          "end": 50,
+          "entity_type": "EMAIL_ADDRESS",
+          "score": 1.0,
+          "start": 30
+        },
+        {
+          "end": 15,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.4,
+          "start": 1
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 15,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "start": 1
+        },
+        {
+          "coverage": "full",
+          "end": 28,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "start": 17
+        },
+        {
+          "coverage": "full",
+          "end": 50,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "start": 30
+        }
+      ],
+      "id": "extension-160",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 15,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "score": 0.4,
+          "start": 1,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 28,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "score": 1.0,
+          "start": 17,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 28,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 17
+        },
+        {
+          "end": 15,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.4,
+          "start": 1
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 15,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "start": 1
+        },
+        {
+          "coverage": "full",
+          "end": 28,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "start": 17
+        },
+        {
+          "coverage": "untouched",
+          "end": 55,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "FN",
+          "start": 30
+        }
+      ],
+      "id": "extension-161",
+      "matches_expected_sanitized": false,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 15,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "score": 0.4,
+          "start": 1,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 28,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "score": 1.0,
+          "start": 17,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 53,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "score": 1.0,
+          "start": 30,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 28,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 17
+        },
+        {
+          "end": 53,
+          "entity_type": "EMAIL_ADDRESS",
+          "score": 1.0,
+          "start": 30
+        },
+        {
+          "end": 41,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 30
+        },
+        {
+          "end": 15,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.4,
+          "start": 1
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 15,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "start": 1
+        },
+        {
+          "coverage": "full",
+          "end": 28,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "start": 17
+        },
+        {
+          "coverage": "full",
+          "end": 53,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "start": 30
+        }
+      ],
+      "id": "extension-162",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [
+        {
+          "end": 15,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "score": 0.4,
+          "start": 1,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 28,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "score": 1.0,
+          "start": 17,
+          "touches_benign": false,
+          "touches_no_gold": false
+        },
+        {
+          "end": 52,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "score": 1.0,
+          "start": 30,
+          "touches_benign": false,
+          "touches_no_gold": false
+        }
+      ],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 28,
+          "entity_type": "CUSTOMER_ID",
+          "score": 1.0,
+          "start": 17
+        },
+        {
+          "end": 52,
+          "entity_type": "EMAIL_ADDRESS",
+          "score": 1.0,
+          "start": 30
+        },
+        {
+          "end": 15,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.4,
+          "start": 1
+        }
+      ],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [
+        {
+          "coverage": "full",
+          "end": 15,
+          "entity_type": "PHONE_NUMBER",
+          "result": "TP",
+          "start": 1
+        },
+        {
+          "coverage": "full",
+          "end": 28,
+          "entity_type": "CUSTOMER_ID",
+          "result": "TP",
+          "start": 17
+        },
+        {
+          "coverage": "full",
+          "end": 52,
+          "entity_type": "EMAIL_ADDRESS",
+          "result": "TP",
+          "start": 30
+        }
+      ],
+      "id": "extension-163",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": null,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 63,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.75,
+          "start": 51
+        }
+      ],
+      "dropped_by_scope": 1,
+      "dropped_by_threshold": 0,
+      "gold": [],
+      "id": "extension-164",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": true,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [],
+      "id": "extension-165",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": true,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [],
+      "id": "extension-166",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": true,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [
+        {
+          "end": 42,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.4,
+          "start": 28
+        },
+        {
+          "end": 56,
+          "entity_type": "PHONE_NUMBER",
+          "score": 0.4,
+          "start": 44
+        }
+      ],
+      "dropped_by_scope": 2,
+      "dropped_by_threshold": 0,
+      "gold": [],
+      "id": "extension-167",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": true,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    },
+    {
+      "applied": [],
+      "benign_characters_removed": 0,
+      "diagnostic_pre_resolution_validated_candidates": [],
+      "dropped_by_scope": 0,
+      "dropped_by_threshold": 0,
+      "gold": [],
+      "id": "extension-168",
+      "matches_expected_sanitized": true,
+      "no_gold_preserved": true,
+      "payload_equals_actual_sanitized": true,
+      "payload_exact_request_id_text_only": true,
+      "provider_calls": 1,
+      "reconstruction_from_applied_spans_equals_output": true,
+      "status": "ok"
+    }
+  ],
+  "meta": {
+    "detector": "presidio",
+    "fixture_sha256": "325894561b5f7e8294edc8efdde9a7a2af3f1377c4a0b229d8533f3a2fa3b114",
+    "frozen_config_sha256": "1531d8b695db5f65414ee7778f4623547a7b67bd5363b9301d9cf2b20cd5eb3c",
+    "holdout_protocol_sha256": "5bfe4eea7a4ea64b0f7358d7075917357a6437e95ba90f4c3e4aed97fbc4b1b7",
+    "packages": {
+      "en-core-web-sm": "3.8.0",
+      "phonenumbers": "9.0.43",
+      "presidio-analyzer": "2.2.366",
+      "regex": "2026.11.9",
+      "spacy": "3.8.18",
+      "tldextract": "5.4.0"
+    },
+    "python": "3.13.7",
+    "resolution_policy": "validate all spans; phone scope gate; type thresholds (score >= t); dedupe same type/range keeping highest score; overlap resolution by length, score, type order EMAIL_ADDRESS>PHONE_NUMBER>CUSTOMER_ID, earlier start; replace right to left",
+    "split": "heldout_v2",
+    "status": "procedural freeze of the development configuration; not a blinded external evaluation",
+    "thresholds": {
+      "CUSTOMER_ID": 1.0,
+      "EMAIL_ADDRESS": 1.0,
+      "PHONE_NUMBER": 0.4
+    }
+  },
+  "metrics": {
+    "micro": {
+      "f1": 0.9502262443438914,
+      "fn": 11,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 0.9051724137931034,
+      "tp": 105
+    },
+    "per_type": {
+      "CUSTOMER_ID": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 36
+      },
+      "EMAIL_ADDRESS": {
+        "f1": 0.8571428571428571,
+        "fn": 11,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.75,
+        "tp": 33
+      },
+      "PHONE_NUMBER": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 36
+      }
+    }
+  },
+  "notes": [
+    "Primary metrics score the spans actually applied after validation, scope gate, thresholds, dedupe and overlap resolution.",
+    "diagnostic_pre_resolution_validated_candidates is a separate diagnostic and is not used for the metrics.",
+    "Provider-boundary counts are separate from accuracy: a detector miss is an accuracy/coverage failure, not a boundary failure.",
+    "Small synthetic template split; not evidence of real-world performance."
+  ],
+  "preservation": {
+    "examples_equal_expected_sanitized": 58,
+    "examples_failed_with_fixed_code": 0,
+    "examples_total": 69,
+    "examples_with_no_gold": 5,
+    "no_gold_examples_preserved": 5
+  },
+  "provider_boundary": {
+    "examples_dispatched": 69,
+    "payload_equals_actual_sanitized": 69,
+    "payload_exact_request_id_text_only": 69,
+    "provider_calls_total": 69,
+    "reconstruction_from_applied_spans_equals_output": 69,
+    "zero_calls_on_failure": 0
+  },
+  "report_version": 1
+}

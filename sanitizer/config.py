@@ -72,3 +72,16 @@ def check_fixture_integrity(cfg: Dict[str, Any], fixture_dir=None) -> None:
         raise
     except Exception:
         raise _bad() from None
+
+
+def verify_extension(fixture_path: Path, config_path: Path) -> str:
+    """Bind both the fresh fixture and its previously selected thresholds to the v2 freeze."""
+    manifest = PROJECT_ROOT / "config" / "heldout_v2.json"
+    try:
+        data = json.loads(manifest.read_text(encoding="utf-8"))
+        if (data["version"] != 2 or data["fixture_sha256"] != file_sha256(fixture_path)
+                or data["config_sha256"] != file_sha256(config_path)):
+            raise _bad()
+        return file_sha256(manifest)
+    except (OSError, KeyError, TypeError, ValueError):
+        raise _bad() from None

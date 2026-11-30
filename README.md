@@ -30,6 +30,20 @@ Two detectors feed one shared pipeline:
 > performance. There is no gateway integration, no retry/fallback behavior, no real-provider call, no UI.
 > The only provider is an in-memory `RecordingMock`.
 
+## Frozen outbound holdout v2
+
+On 69 synthetic messages, the regex baseline removed all 116 labeled spans from the outbound mock payload. Presidio left 11 email spans intact. Both detectors preserved all five benign-only messages and removed zero benign characters. Each detector dispatched 69/69 requests through the recording mock. In every call the payload contained only the request ID and sanitized text, and the reconstructed applied spans matched the output.
+
+| Entity | Gold spans | Baseline TP / FP / FN | Presidio TP / FP / FN | Presidio exact-span recall |
+|---|---:|---:|---:|---:|
+| Email | 44 | 44 / 0 / 0 | 33 / 0 / 11 | 75% |
+| Phone | 36 | 36 / 0 / 0 | 36 / 0 / 0 | 100% |
+| Customer ID | 36 | 36 / 0 / 0 | 36 / 0 / 0 | 100% |
+
+The new fixture uses 16 contextual templates with four deterministic variants each and five distinct negative controls. Labels were authored with the synthetic examples under the original entity contract before either detector ran. The experiment reused the original thresholds. The metrics count exact type and code-point offsets, with partial coverage counted separately. All 11 missed emails used the synthetic `.invalid` suffix. Repetition within template families limits generalization.
+
+Run `python -m sanitizer evaluate --split heldout_v2 --detector baseline` or substitute `presidio` in the pinned candidate environment. The CLI verifies the original configuration and new fixture hashes before scoring. Review [the freeze](config/heldout_v2.json), [baseline report](reports/heldout_v2_baseline.json) and [Presidio report](reports/heldout_v2_presidio.json).
+
 ## Pipeline (shared by `sanitize`, `dispatch`, the CLI and the evaluation)
 
 validate request ID → size/UTF-8 checks → detector → **validate every span** → phone scope gate (a phone
