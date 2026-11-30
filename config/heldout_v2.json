@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "source": "Authored synthetic templates and labels, four deterministic variants per positive template and five distinct negative controls. No training or parameter selection.",
+  "fixture_sha256": "325894561b5f7e8294edc8efdde9a7a2af3f1377c4a0b229d8533f3a2fa3b114",
+  "config_sha256": "1531d8b695db5f65414ee7778f4623547a7b67bd5363b9301d9cf2b20cd5eb3c",
+  "examples": 69,
+  "templates": 21,
+  "scoring": "Use existing run_split on raw inputs and RecordingMock. Exact match requires entity type and both offsets. Count untouched or partially covered gold spans in successful outbound calls; count union of non-gold code points removed. Separate failed dispatches from leakage. Compare archived frozen thresholds for each detector."
+}
