@@ -108,6 +108,17 @@ class CandidateUnavailable(unittest.TestCase):
 
 
 class EvaluationCommands(unittest.TestCase):
+    def test_extension_requires_original_threshold_config_bytes(self):
+        cfg = Path(__file__).resolve().parents[1] / "config" / "frozen_config.json"
+        with tempfile.TemporaryDirectory() as directory:
+            alternate = Path(directory) / "changed.json"
+            alternate.write_bytes(cfg.read_bytes() + b"\n")
+            output = Path(directory) / "report.json"
+            rc, _, err, _ = cli(["evaluate", "--split", "heldout_v2", "--detector", "baseline",
+                                  "--config", str(alternate), "--out", str(output)])
+            self.assertEqual((rc, err), (2, "SANITIZER_INVALID_CONFIG\n"))
+            self.assertFalse(output.exists())
+
     def test_heldout_requires_the_frozen_config(self):
         with tempfile.TemporaryDirectory() as d:
             for det in ("baseline", "presidio"):

@@ -1,0 +1,1065 @@
+{
+  "schema_version": 1,
+  "split": "heldout_v2",
+  "offset_unit": "python_unicode_codepoint",
+  "examples": [
+    {
+      "id": "extension-100",
+      "text": "routing record\nreply=<desk.100@example.org>\ncase=<CUST-600100>",
+      "entities": [
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 22,
+          "end": 42
+        },
+        {
+          "entity_type": "CUSTOMER_ID",
+          "start": 50,
+          "end": 61
+        }
+      ],
+      "expected_sanitized": "routing record\nreply=<[EMAIL_ADDRESS]>\ncase=<[CUSTOMER_ID]>"
+    },
+    {
+      "id": "extension-101",
+      "text": "routing record\nreply=<alias+101@records.invalid>\ncase=<CUST-600101>",
+      "entities": [
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 22,
+          "end": 47
+        },
+        {
+          "entity_type": "CUSTOMER_ID",
+          "start": 55,
+          "end": 66
+        }
+      ],
+      "expected_sanitized": "routing record\nreply=<[EMAIL_ADDRESS]>\ncase=<[CUSTOMER_ID]>"
+    },
+    {
+      "id": "extension-102",
+      "text": "routing record\nreply=<CUST-800102@example.net>\ncase=<CUST-600102>",
+      "entities": [
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 22,
+          "end": 45
+        },
+        {
+          "entity_type": "CUSTOMER_ID",
+          "start": 53,
+          "end": 64
+        }
+      ],
+      "expected_sanitized": "routing record\nreply=<[EMAIL_ADDRESS]>\ncase=<[CUSTOMER_ID]>"
+    },
+    {
+      "id": "extension-103",
+      "text": "routing record\nreply=<a_103@dept.example.com>\ncase=<CUST-600103>",
+      "entities": [
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 22,
+          "end": 44
+        },
+        {
+          "entity_type": "CUSTOMER_ID",
+          "start": 52,
+          "end": 63
+        }
+      ],
+      "expected_sanitized": "routing record\nreply=<[EMAIL_ADDRESS]>\ncase=<[CUSTOMER_ID]>"
+    },
+    {
+      "id": "extension-104",
+      "text": "Operator wrote \u201c(202) 555-0104\u201d and requested a morning callback.",
+      "entities": [
+        {
+          "entity_type": "PHONE_NUMBER",
+          "start": 16,
+          "end": 30
+        }
+      ],
+      "expected_sanitized": "Operator wrote \u201c[PHONE_NUMBER]\u201d and requested a morning callback."
+    },
+    {
+      "id": "extension-105",
+      "text": "Operator wrote \u201c(415) 555-0105\u201d and requested a morning callback.",
+      "entities": [
+        {
+          "entity_type": "PHONE_NUMBER",
+          "start": 16,
+          "end": 30
+        }
+      ],
+      "expected_sanitized": "Operator wrote \u201c[PHONE_NUMBER]\u201d and requested a morning callback."
+    },
+    {
+      "id": "extension-106",
+      "text": "Operator wrote \u201c(303) 555-0106\u201d and requested a morning callback.",
+      "entities": [
+        {
+          "entity_type": "PHONE_NUMBER",
+          "start": 16,
+          "end": 30
+        }
+      ],
+      "expected_sanitized": "Operator wrote \u201c[PHONE_NUMBER]\u201d and requested a morning callback."
+    },
+    {
+      "id": "extension-107",
+      "text": "Operator wrote \u201c(617) 555-0107\u201d and requested a morning callback.",
+      "entities": [
+        {
+          "entity_type": "PHONE_NUMBER",
+          "start": 16,
+          "end": 30
+        }
+      ],
+      "expected_sanitized": "Operator wrote \u201c[PHONE_NUMBER]\u201d and requested a morning callback."
+    },
+    {
+      "id": "extension-108",
+      "text": "Account handoff [CUST-600108] / mailto:desk.108@example.org; keep the semicolon.",
+      "entities": [
+        {
+          "entity_type": "CUSTOMER_ID",
+          "start": 17,
+          "end": 28
+        },
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 39,
+          "end": 59
+        }
+      ],
+      "expected_sanitized": "Account handoff [[CUSTOMER_ID]] / mailto:[EMAIL_ADDRESS]; keep the semicolon."
+    },
+    {
+      "id": "extension-109",
+      "text": "Account handoff [CUST-600109] / mailto:alias+109@records.invalid; keep the semicolon.",
+      "entities": [
+        {
+          "entity_type": "CUSTOMER_ID",
+          "start": 17,
+          "end": 28
+        },
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 39,
+          "end": 64
+        }
+      ],
+      "expected_sanitized": "Account handoff [[CUSTOMER_ID]] / mailto:[EMAIL_ADDRESS]; keep the semicolon."
+    },
+    {
+      "id": "extension-110",
+      "text": "Account handoff [CUST-600110] / mailto:CUST-800110@example.net; keep the semicolon.",
+      "entities": [
+        {
+          "entity_type": "CUSTOMER_ID",
+          "start": 17,
+          "end": 28
+        },
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 39,
+          "end": 62
+        }
+      ],
+      "expected_sanitized": "Account handoff [[CUSTOMER_ID]] / mailto:[EMAIL_ADDRESS]; keep the semicolon."
+    },
+    {
+      "id": "extension-111",
+      "text": "Account handoff [CUST-600111] / mailto:a_111@dept.example.com; keep the semicolon.",
+      "entities": [
+        {
+          "entity_type": "CUSTOMER_ID",
+          "start": 17,
+          "end": 28
+        },
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 39,
+          "end": 61
+        }
+      ],
+      "expected_sanitized": "Account handoff [[CUSTOMER_ID]] / mailto:[EMAIL_ADDRESS]; keep the semicolon."
+    },
+    {
+      "id": "extension-112",
+      "text": "Badge notes: (ID CUST-600112), (phone (202) 555-0112), (alias desk.112@example.org).",
+      "entities": [
+        {
+          "entity_type": "CUSTOMER_ID",
+          "start": 17,
+          "end": 28
+        },
+        {
+          "entity_type": "PHONE_NUMBER",
+          "start": 38,
+          "end": 52
+        },
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 62,
+          "end": 82
+        }
+      ],
+      "expected_sanitized": "Badge notes: (ID [CUSTOMER_ID]), (phone [PHONE_NUMBER]), (alias [EMAIL_ADDRESS])."
+    },
+    {
+      "id": "extension-113",
+      "text": "Badge notes: (ID CUST-600113), (phone (415) 555-0113), (alias alias+113@records.invalid).",
+      "entities": [
+        {
+          "entity_type": "CUSTOMER_ID",
+          "start": 17,
+          "end": 28
+        },
+        {
+          "entity_type": "PHONE_NUMBER",
+          "start": 38,
+          "end": 52
+        },
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 62,
+          "end": 87
+        }
+      ],
+      "expected_sanitized": "Badge notes: (ID [CUSTOMER_ID]), (phone [PHONE_NUMBER]), (alias [EMAIL_ADDRESS])."
+    },
+    {
+      "id": "extension-114",
+      "text": "Badge notes: (ID CUST-600114), (phone (303) 555-0114), (alias CUST-800114@example.net).",
+      "entities": [
+        {
+          "entity_type": "CUSTOMER_ID",
+          "start": 17,
+          "end": 28
+        },
+        {
+          "entity_type": "PHONE_NUMBER",
+          "start": 38,
+          "end": 52
+        },
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 62,
+          "end": 85
+        }
+      ],
+      "expected_sanitized": "Badge notes: (ID [CUSTOMER_ID]), (phone [PHONE_NUMBER]), (alias [EMAIL_ADDRESS])."
+    },
+    {
+      "id": "extension-115",
+      "text": "Badge notes: (ID CUST-600115), (phone (617) 555-0115), (alias a_115@dept.example.com).",
+      "entities": [
+        {
+          "entity_type": "CUSTOMER_ID",
+          "start": 17,
+          "end": 28
+        },
+        {
+          "entity_type": "PHONE_NUMBER",
+          "start": 38,
+          "end": 52
+        },
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 62,
+          "end": 84
+        }
+      ],
+      "expected_sanitized": "Badge notes: (ID [CUSTOMER_ID]), (phone [PHONE_NUMBER]), (alias [EMAIL_ADDRESS])."
+    },
+    {
+      "id": "extension-116",
+      "text": "Queue CUST-600116 \u2014 use desk.116@example.org or (202) 555-0116 after 09:00.",
+      "entities": [
+        {
+          "entity_type": "CUSTOMER_ID",
+          "start": 6,
+          "end": 17
+        },
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 24,
+          "end": 44
+        },
+        {
+          "entity_type": "PHONE_NUMBER",
+          "start": 48,
+          "end": 62
+        }
+      ],
+      "expected_sanitized": "Queue [CUSTOMER_ID] \u2014 use [EMAIL_ADDRESS] or [PHONE_NUMBER] after 09:00."
+    },
+    {
+      "id": "extension-117",
+      "text": "Queue CUST-600117 \u2014 use alias+117@records.invalid or (415) 555-0117 after 09:00.",
+      "entities": [
+        {
+          "entity_type": "CUSTOMER_ID",
+          "start": 6,
+          "end": 17
+        },
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 24,
+          "end": 49
+        },
+        {
+          "entity_type": "PHONE_NUMBER",
+          "start": 53,
+          "end": 67
+        }
+      ],
+      "expected_sanitized": "Queue [CUSTOMER_ID] \u2014 use [EMAIL_ADDRESS] or [PHONE_NUMBER] after 09:00."
+    },
+    {
+      "id": "extension-118",
+      "text": "Queue CUST-600118 \u2014 use CUST-800118@example.net or (303) 555-0118 after 09:00.",
+      "entities": [
+        {
+          "entity_type": "CUSTOMER_ID",
+          "start": 6,
+          "end": 17
+        },
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 24,
+          "end": 47
+        },
+        {
+          "entity_type": "PHONE_NUMBER",
+          "start": 51,
+          "end": 65
+        }
+      ],
+      "expected_sanitized": "Queue [CUSTOMER_ID] \u2014 use [EMAIL_ADDRESS] or [PHONE_NUMBER] after 09:00."
+    },
+    {
+      "id": "extension-119",
+      "text": "Queue CUST-600119 \u2014 use a_119@dept.example.com or (617) 555-0119 after 09:00.",
+      "entities": [
+        {
+          "entity_type": "CUSTOMER_ID",
+          "start": 6,
+          "end": 17
+        },
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 24,
+          "end": 46
+        },
+        {
+          "entity_type": "PHONE_NUMBER",
+          "start": 50,
+          "end": 64
+        }
+      ],
+      "expected_sanitized": "Queue [CUSTOMER_ID] \u2014 use [EMAIL_ADDRESS] or [PHONE_NUMBER] after 09:00."
+    },
+    {
+      "id": "extension-120",
+      "text": "callback\t(202) 555-0120\r\ndestination\tdesk.120@example.org",
+      "entities": [
+        {
+          "entity_type": "PHONE_NUMBER",
+          "start": 9,
+          "end": 23
+        },
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 37,
+          "end": 57
+        }
+      ],
+      "expected_sanitized": "callback\t[PHONE_NUMBER]\r\ndestination\t[EMAIL_ADDRESS]"
+    },
+    {
+      "id": "extension-121",
+      "text": "callback\t(415) 555-0121\r\ndestination\talias+121@records.invalid",
+      "entities": [
+        {
+          "entity_type": "PHONE_NUMBER",
+          "start": 9,
+          "end": 23
+        },
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 37,
+          "end": 62
+        }
+      ],
+      "expected_sanitized": "callback\t[PHONE_NUMBER]\r\ndestination\t[EMAIL_ADDRESS]"
+    },
+    {
+      "id": "extension-122",
+      "text": "callback\t(303) 555-0122\r\ndestination\tCUST-800122@example.net",
+      "entities": [
+        {
+          "entity_type": "PHONE_NUMBER",
+          "start": 9,
+          "end": 23
+        },
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 37,
+          "end": 60
+        }
+      ],
+      "expected_sanitized": "callback\t[PHONE_NUMBER]\r\ndestination\t[EMAIL_ADDRESS]"
+    },
+    {
+      "id": "extension-123",
+      "text": "callback\t(617) 555-0123\r\ndestination\ta_123@dept.example.com",
+      "entities": [
+        {
+          "entity_type": "PHONE_NUMBER",
+          "start": 9,
+          "end": 23
+        },
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 37,
+          "end": 59
+        }
+      ],
+      "expected_sanitized": "callback\t[PHONE_NUMBER]\r\ndestination\t[EMAIL_ADDRESS]"
+    },
+    {
+      "id": "extension-124",
+      "text": "Caller wrote (202) 555-0124; repeated in transcript: (202) 555-0124.",
+      "entities": [
+        {
+          "entity_type": "PHONE_NUMBER",
+          "start": 13,
+          "end": 27
+        },
+        {
+          "entity_type": "PHONE_NUMBER",
+          "start": 53,
+          "end": 67
+        }
+      ],
+      "expected_sanitized": "Caller wrote [PHONE_NUMBER]; repeated in transcript: [PHONE_NUMBER]."
+    },
+    {
+      "id": "extension-125",
+      "text": "Caller wrote (415) 555-0125; repeated in transcript: (415) 555-0125.",
+      "entities": [
+        {
+          "entity_type": "PHONE_NUMBER",
+          "start": 13,
+          "end": 27
+        },
+        {
+          "entity_type": "PHONE_NUMBER",
+          "start": 53,
+          "end": 67
+        }
+      ],
+      "expected_sanitized": "Caller wrote [PHONE_NUMBER]; repeated in transcript: [PHONE_NUMBER]."
+    },
+    {
+      "id": "extension-126",
+      "text": "Caller wrote (303) 555-0126; repeated in transcript: (303) 555-0126.",
+      "entities": [
+        {
+          "entity_type": "PHONE_NUMBER",
+          "start": 13,
+          "end": 27
+        },
+        {
+          "entity_type": "PHONE_NUMBER",
+          "start": 53,
+          "end": 67
+        }
+      ],
+      "expected_sanitized": "Caller wrote [PHONE_NUMBER]; repeated in transcript: [PHONE_NUMBER]."
+    },
+    {
+      "id": "extension-127",
+      "text": "Caller wrote (617) 555-0127; repeated in transcript: (617) 555-0127.",
+      "entities": [
+        {
+          "entity_type": "PHONE_NUMBER",
+          "start": 13,
+          "end": 27
+        },
+        {
+          "entity_type": "PHONE_NUMBER",
+          "start": 53,
+          "end": 67
+        }
+      ],
+      "expected_sanitized": "Caller wrote [PHONE_NUMBER]; repeated in transcript: [PHONE_NUMBER]."
+    },
+    {
+      "id": "extension-128",
+      "text": "Case number? \u00abCUST-600128\u00bb. Backup: CUST-12.",
+      "entities": [
+        {
+          "entity_type": "CUSTOMER_ID",
+          "start": 14,
+          "end": 25
+        }
+      ],
+      "expected_sanitized": "Case number? \u00ab[CUSTOMER_ID]\u00bb. Backup: CUST-12."
+    },
+    {
+      "id": "extension-129",
+      "text": "Case number? \u00abCUST-600129\u00bb. Backup: CUST-12.",
+      "entities": [
+        {
+          "entity_type": "CUSTOMER_ID",
+          "start": 14,
+          "end": 25
+        }
+      ],
+      "expected_sanitized": "Case number? \u00ab[CUSTOMER_ID]\u00bb. Backup: CUST-12."
+    },
+    {
+      "id": "extension-130",
+      "text": "Case number? \u00abCUST-600130\u00bb. Backup: CUST-12.",
+      "entities": [
+        {
+          "entity_type": "CUSTOMER_ID",
+          "start": 14,
+          "end": 25
+        }
+      ],
+      "expected_sanitized": "Case number? \u00ab[CUSTOMER_ID]\u00bb. Backup: CUST-12."
+    },
+    {
+      "id": "extension-131",
+      "text": "Case number? \u00abCUST-600131\u00bb. Backup: CUST-12.",
+      "entities": [
+        {
+          "entity_type": "CUSTOMER_ID",
+          "start": 14,
+          "end": 25
+        }
+      ],
+      "expected_sanitized": "Case number? \u00ab[CUSTOMER_ID]\u00bb. Backup: CUST-12."
+    },
+    {
+      "id": "extension-132",
+      "text": "Mailbox = \u201cdesk.132@example.org\u201d; prefix user@localhost stays.",
+      "entities": [
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 11,
+          "end": 31
+        }
+      ],
+      "expected_sanitized": "Mailbox = \u201c[EMAIL_ADDRESS]\u201d; prefix user@localhost stays."
+    },
+    {
+      "id": "extension-133",
+      "text": "Mailbox = \u201calias+133@records.invalid\u201d; prefix user@localhost stays.",
+      "entities": [
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 11,
+          "end": 36
+        }
+      ],
+      "expected_sanitized": "Mailbox = \u201c[EMAIL_ADDRESS]\u201d; prefix user@localhost stays."
+    },
+    {
+      "id": "extension-134",
+      "text": "Mailbox = \u201cCUST-800134@example.net\u201d; prefix user@localhost stays.",
+      "entities": [
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 11,
+          "end": 34
+        }
+      ],
+      "expected_sanitized": "Mailbox = \u201c[EMAIL_ADDRESS]\u201d; prefix user@localhost stays."
+    },
+    {
+      "id": "extension-135",
+      "text": "Mailbox = \u201ca_135@dept.example.com\u201d; prefix user@localhost stays.",
+      "entities": [
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 11,
+          "end": 33
+        }
+      ],
+      "expected_sanitized": "Mailbox = \u201c[EMAIL_ADDRESS]\u201d; prefix user@localhost stays."
+    },
+    {
+      "id": "extension-136",
+      "text": "Footer: \ud83d\udcecdesk.136@example.org / reference [CUST-600136]",
+      "entities": [
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 9,
+          "end": 29
+        },
+        {
+          "entity_type": "CUSTOMER_ID",
+          "start": 43,
+          "end": 54
+        }
+      ],
+      "expected_sanitized": "Footer: \ud83d\udcec[EMAIL_ADDRESS] / reference [[CUSTOMER_ID]]"
+    },
+    {
+      "id": "extension-137",
+      "text": "Footer: \ud83d\udcecalias+137@records.invalid / reference [CUST-600137]",
+      "entities": [
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 9,
+          "end": 34
+        },
+        {
+          "entity_type": "CUSTOMER_ID",
+          "start": 48,
+          "end": 59
+        }
+      ],
+      "expected_sanitized": "Footer: \ud83d\udcec[EMAIL_ADDRESS] / reference [[CUSTOMER_ID]]"
+    },
+    {
+      "id": "extension-138",
+      "text": "Footer: \ud83d\udcecCUST-800138@example.net / reference [CUST-600138]",
+      "entities": [
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 9,
+          "end": 32
+        },
+        {
+          "entity_type": "CUSTOMER_ID",
+          "start": 46,
+          "end": 57
+        }
+      ],
+      "expected_sanitized": "Footer: \ud83d\udcec[EMAIL_ADDRESS] / reference [[CUSTOMER_ID]]"
+    },
+    {
+      "id": "extension-139",
+      "text": "Footer: \ud83d\udceca_139@dept.example.com / reference [CUST-600139]",
+      "entities": [
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 9,
+          "end": 31
+        },
+        {
+          "entity_type": "CUSTOMER_ID",
+          "start": 45,
+          "end": 56
+        }
+      ],
+      "expected_sanitized": "Footer: \ud83d\udcec[EMAIL_ADDRESS] / reference [[CUSTOMER_ID]]"
+    },
+    {
+      "id": "extension-140",
+      "text": "Text in parentheses (desk.140@example.org); an underscore masks xCUST-123456_y.",
+      "entities": [
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 21,
+          "end": 41
+        }
+      ],
+      "expected_sanitized": "Text in parentheses ([EMAIL_ADDRESS]); an underscore masks xCUST-123456_y."
+    },
+    {
+      "id": "extension-141",
+      "text": "Text in parentheses (alias+141@records.invalid); an underscore masks xCUST-123456_y.",
+      "entities": [
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 21,
+          "end": 46
+        }
+      ],
+      "expected_sanitized": "Text in parentheses ([EMAIL_ADDRESS]); an underscore masks xCUST-123456_y."
+    },
+    {
+      "id": "extension-142",
+      "text": "Text in parentheses (CUST-800142@example.net); an underscore masks xCUST-123456_y.",
+      "entities": [
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 21,
+          "end": 44
+        }
+      ],
+      "expected_sanitized": "Text in parentheses ([EMAIL_ADDRESS]); an underscore masks xCUST-123456_y."
+    },
+    {
+      "id": "extension-143",
+      "text": "Text in parentheses (a_143@dept.example.com); an underscore masks xCUST-123456_y.",
+      "entities": [
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 21,
+          "end": 43
+        }
+      ],
+      "expected_sanitized": "Text in parentheses ([EMAIL_ADDRESS]); an underscore masks xCUST-123456_y."
+    },
+    {
+      "id": "extension-144",
+      "text": "Robot log [phone:(202) 555-0144] [hint:415-555-0188]",
+      "entities": [
+        {
+          "entity_type": "PHONE_NUMBER",
+          "start": 17,
+          "end": 31
+        }
+      ],
+      "expected_sanitized": "Robot log [phone:[PHONE_NUMBER]] [hint:415-555-0188]"
+    },
+    {
+      "id": "extension-145",
+      "text": "Robot log [phone:(415) 555-0145] [hint:415-555-0188]",
+      "entities": [
+        {
+          "entity_type": "PHONE_NUMBER",
+          "start": 17,
+          "end": 31
+        }
+      ],
+      "expected_sanitized": "Robot log [phone:[PHONE_NUMBER]] [hint:415-555-0188]"
+    },
+    {
+      "id": "extension-146",
+      "text": "Robot log [phone:(303) 555-0146] [hint:415-555-0188]",
+      "entities": [
+        {
+          "entity_type": "PHONE_NUMBER",
+          "start": 17,
+          "end": 31
+        }
+      ],
+      "expected_sanitized": "Robot log [phone:[PHONE_NUMBER]] [hint:415-555-0188]"
+    },
+    {
+      "id": "extension-147",
+      "text": "Robot log [phone:(617) 555-0147] [hint:415-555-0188]",
+      "entities": [
+        {
+          "entity_type": "PHONE_NUMBER",
+          "start": 17,
+          "end": 31
+        }
+      ],
+      "expected_sanitized": "Robot log [phone:[PHONE_NUMBER]] [hint:415-555-0188]"
+    },
+    {
+      "id": "extension-148",
+      "text": "Invoice for CUST-600148! Sender \u00abdesk.148@example.org\u00bb closed it.",
+      "entities": [
+        {
+          "entity_type": "CUSTOMER_ID",
+          "start": 12,
+          "end": 23
+        },
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 33,
+          "end": 53
+        }
+      ],
+      "expected_sanitized": "Invoice for [CUSTOMER_ID]! Sender \u00ab[EMAIL_ADDRESS]\u00bb closed it."
+    },
+    {
+      "id": "extension-149",
+      "text": "Invoice for CUST-600149! Sender \u00abalias+149@records.invalid\u00bb closed it.",
+      "entities": [
+        {
+          "entity_type": "CUSTOMER_ID",
+          "start": 12,
+          "end": 23
+        },
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 33,
+          "end": 58
+        }
+      ],
+      "expected_sanitized": "Invoice for [CUSTOMER_ID]! Sender \u00ab[EMAIL_ADDRESS]\u00bb closed it."
+    },
+    {
+      "id": "extension-150",
+      "text": "Invoice for CUST-600150! Sender \u00abCUST-800150@example.net\u00bb closed it.",
+      "entities": [
+        {
+          "entity_type": "CUSTOMER_ID",
+          "start": 12,
+          "end": 23
+        },
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 33,
+          "end": 56
+        }
+      ],
+      "expected_sanitized": "Invoice for [CUSTOMER_ID]! Sender \u00ab[EMAIL_ADDRESS]\u00bb closed it."
+    },
+    {
+      "id": "extension-151",
+      "text": "Invoice for CUST-600151! Sender \u00aba_151@dept.example.com\u00bb closed it.",
+      "entities": [
+        {
+          "entity_type": "CUSTOMER_ID",
+          "start": 12,
+          "end": 23
+        },
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 33,
+          "end": 55
+        }
+      ],
+      "expected_sanitized": "Invoice for [CUSTOMER_ID]! Sender \u00ab[EMAIL_ADDRESS]\u00bb closed it."
+    },
+    {
+      "id": "extension-152",
+      "text": "Backtick example: `CUST-600152`; support `(202) 555-0152`.",
+      "entities": [
+        {
+          "entity_type": "CUSTOMER_ID",
+          "start": 19,
+          "end": 30
+        },
+        {
+          "entity_type": "PHONE_NUMBER",
+          "start": 42,
+          "end": 56
+        }
+      ],
+      "expected_sanitized": "Backtick example: `[CUSTOMER_ID]`; support `[PHONE_NUMBER]`."
+    },
+    {
+      "id": "extension-153",
+      "text": "Backtick example: `CUST-600153`; support `(415) 555-0153`.",
+      "entities": [
+        {
+          "entity_type": "CUSTOMER_ID",
+          "start": 19,
+          "end": 30
+        },
+        {
+          "entity_type": "PHONE_NUMBER",
+          "start": 42,
+          "end": 56
+        }
+      ],
+      "expected_sanitized": "Backtick example: `[CUSTOMER_ID]`; support `[PHONE_NUMBER]`."
+    },
+    {
+      "id": "extension-154",
+      "text": "Backtick example: `CUST-600154`; support `(303) 555-0154`.",
+      "entities": [
+        {
+          "entity_type": "CUSTOMER_ID",
+          "start": 19,
+          "end": 30
+        },
+        {
+          "entity_type": "PHONE_NUMBER",
+          "start": 42,
+          "end": 56
+        }
+      ],
+      "expected_sanitized": "Backtick example: `[CUSTOMER_ID]`; support `[PHONE_NUMBER]`."
+    },
+    {
+      "id": "extension-155",
+      "text": "Backtick example: `CUST-600155`; support `(617) 555-0155`.",
+      "entities": [
+        {
+          "entity_type": "CUSTOMER_ID",
+          "start": 19,
+          "end": 30
+        },
+        {
+          "entity_type": "PHONE_NUMBER",
+          "start": 42,
+          "end": 56
+        }
+      ],
+      "expected_sanitized": "Backtick example: `[CUSTOMER_ID]`; support `[PHONE_NUMBER]`."
+    },
+    {
+      "id": "extension-156",
+      "text": "Second line\nemail:desk.156@example.org\n(no other fields)",
+      "entities": [
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 18,
+          "end": 38
+        }
+      ],
+      "expected_sanitized": "Second line\nemail:[EMAIL_ADDRESS]\n(no other fields)"
+    },
+    {
+      "id": "extension-157",
+      "text": "Second line\nemail:alias+157@records.invalid\n(no other fields)",
+      "entities": [
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 18,
+          "end": 43
+        }
+      ],
+      "expected_sanitized": "Second line\nemail:[EMAIL_ADDRESS]\n(no other fields)"
+    },
+    {
+      "id": "extension-158",
+      "text": "Second line\nemail:CUST-800158@example.net\n(no other fields)",
+      "entities": [
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 18,
+          "end": 41
+        }
+      ],
+      "expected_sanitized": "Second line\nemail:[EMAIL_ADDRESS]\n(no other fields)"
+    },
+    {
+      "id": "extension-159",
+      "text": "Second line\nemail:a_159@dept.example.com\n(no other fields)",
+      "entities": [
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 18,
+          "end": 40
+        }
+      ],
+      "expected_sanitized": "Second line\nemail:[EMAIL_ADDRESS]\n(no other fields)"
+    },
+    {
+      "id": "extension-160",
+      "text": "\t(202) 555-0160,\tCUST-600160,\tdesk.160@example.org\t",
+      "entities": [
+        {
+          "entity_type": "PHONE_NUMBER",
+          "start": 1,
+          "end": 15
+        },
+        {
+          "entity_type": "CUSTOMER_ID",
+          "start": 17,
+          "end": 28
+        },
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 30,
+          "end": 50
+        }
+      ],
+      "expected_sanitized": "\t[PHONE_NUMBER],\t[CUSTOMER_ID],\t[EMAIL_ADDRESS]\t"
+    },
+    {
+      "id": "extension-161",
+      "text": "\t(415) 555-0161,\tCUST-600161,\talias+161@records.invalid\t",
+      "entities": [
+        {
+          "entity_type": "PHONE_NUMBER",
+          "start": 1,
+          "end": 15
+        },
+        {
+          "entity_type": "CUSTOMER_ID",
+          "start": 17,
+          "end": 28
+        },
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 30,
+          "end": 55
+        }
+      ],
+      "expected_sanitized": "\t[PHONE_NUMBER],\t[CUSTOMER_ID],\t[EMAIL_ADDRESS]\t"
+    },
+    {
+      "id": "extension-162",
+      "text": "\t(303) 555-0162,\tCUST-600162,\tCUST-800162@example.net\t",
+      "entities": [
+        {
+          "entity_type": "PHONE_NUMBER",
+          "start": 1,
+          "end": 15
+        },
+        {
+          "entity_type": "CUSTOMER_ID",
+          "start": 17,
+          "end": 28
+        },
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 30,
+          "end": 53
+        }
+      ],
+      "expected_sanitized": "\t[PHONE_NUMBER],\t[CUSTOMER_ID],\t[EMAIL_ADDRESS]\t"
+    },
+    {
+      "id": "extension-163",
+      "text": "\t(617) 555-0163,\tCUST-600163,\ta_163@dept.example.com\t",
+      "entities": [
+        {
+          "entity_type": "PHONE_NUMBER",
+          "start": 1,
+          "end": 15
+        },
+        {
+          "entity_type": "CUSTOMER_ID",
+          "start": 17,
+          "end": 28
+        },
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 30,
+          "end": 52
+        }
+      ],
+      "expected_sanitized": "\t[PHONE_NUMBER],\t[CUSTOMER_ID],\t[EMAIL_ADDRESS]\t"
+    },
+    {
+      "id": "extension-164",
+      "text": "Tracking CUST-1234567; alias user@localhost; phone 202.555.0131.",
+      "entities": [],
+      "expected_sanitized": "Tracking CUST-1234567; alias user@localhost; phone 202.555.0131."
+    },
+    {
+      "id": "extension-165",
+      "text": "Reference: _CUST-123456, CUST-1122, cust-100001 or CUST_100001.",
+      "entities": [],
+      "expected_sanitized": "Reference: _CUST-123456, CUST-1122, cust-100001 or CUST_100001."
+    },
+    {
+      "id": "extension-166",
+      "text": "A dotted IP 192.0.2.44, a time 11:20:55 and a six-digit job 773921.",
+      "entities": [],
+      "expected_sanitized": "A dotted IP 192.0.2.44, a time 11:20:55 and a six-digit job 773921."
+    },
+    {
+      "id": "extension-167",
+      "text": "Dial formats outside scope: (202) 555 0102, 202-555-0102, (102) 555-0102.",
+      "entities": [],
+      "expected_sanitized": "Dial formats outside scope: (202) 555 0102, 202-555-0102, (102) 555-0102."
+    },
+    {
+      "id": "extension-168",
+      "text": "Paste @domain.example or a single-label word@intranet; leave both alone.",
+      "entities": [],
+      "expected_sanitized": "Paste @domain.example or a single-label word@intranet; leave both alone."
+    }
+  ]
+}

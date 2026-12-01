@@ -25,7 +25,7 @@ def main(detectors) -> int:
     bad = 0
     with tempfile.TemporaryDirectory() as d:
         for det in detectors:
-            for split in ("development", "heldout"):
+            for split in ("development", "heldout", "heldout_v2"):
                 out = Path(d) / f"{split}_{det}.json"
                 p = subprocess.run([sys.executable, "-m", "sanitizer", "evaluate", "--detector", det, "--split", split,
                                     "--config", str(ROOT / "config" / "frozen_config.json"), "--out", str(out)],

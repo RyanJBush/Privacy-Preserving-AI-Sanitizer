@@ -7,7 +7,7 @@ to stderr, nothing to stdout, exit 2.
   inspect-fixture        explicit synthetic inspection of dev-001 (prints the canaries)
   demo [--detector ...]  explicit synthetic inspection of fixture examples (prints fabricated values)
   select-thresholds      development-only threshold selection + procedural freeze (writes frozen_config.json)
-  evaluate --detector D --split development|heldout   writes a privacy-safe JSON report
+  evaluate --detector D --split development|heldout|heldout_v2   writes a privacy-safe JSON report
 """
 import json
 import logging
@@ -16,7 +16,7 @@ from argparse import ArgumentParser
 from pathlib import Path
 
 from .config import (DEFAULT_CONFIG, FIXTURE_DIR, PROJECT_ROOT, check_fixture_integrity, file_sha256,
-                     load_frozen_config, validate_thresholds)
+                     load_frozen_config, validate_thresholds, verify_extension)
 from .core import (ENTITY_PRIORITY, ERR_CONFIG_REQUIRED, ERR_INTERNAL, ERR_INVALID_ARGUMENTS, ERR_INVALID_CONFIG,
                    MAX_INPUT_BYTES, RecordingMock, SanitizerError, baseline_detector, decode_input,
                    run_pipeline, validate_request_id)
@@ -99,12 +99,14 @@ def _evaluate(args, stdout):
         if split != "development" or args.detector != "presidio":
             raise SanitizerError(ERR_INVALID_ARGUMENTS)
         th, extra = _parse_thresholds(args.debug_thresholds), {"debug_thresholds": True}
-    elif split == "heldout" or args.detector == "presidio":
+    elif split != "development" or args.detector == "presidio":
         # the held-out command REQUIRES the frozen config (for both detectors); the candidate always needs it
         if not cfg_path.is_file():
-            raise SanitizerError(ERR_CONFIG_REQUIRED if split == "heldout" else ERR_INVALID_CONFIG)
+            raise SanitizerError(ERR_CONFIG_REQUIRED if split != "development" else ERR_INVALID_CONFIG)
         cfg = load_frozen_config(cfg_path)
         check_fixture_integrity(cfg)
+        if split == "heldout_v2":
+            extra["holdout_protocol_sha256"] = verify_extension(fx_path, cfg_path)
         cfg_sha = file_sha256(cfg_path)
         th = cfg["thresholds"] if args.detector == "presidio" else dict(BASELINE_THRESHOLDS)
     else:  # baseline on development: fixed thresholds, no freeze needed
@@ -172,7 +174,7 @@ def main(argv=None, stdin=None, stdout=None, stderr=None, detector=None, provide
     s.add_argument("--allow-refreeze", action="store_true")
     e = sub.add_parser("evaluate")
     e.add_argument("--detector", choices=DETECTOR_NAMES, required=True)
-    e.add_argument("--split", choices=("development", "heldout"), required=True)
+    e.add_argument("--split", choices=("development", "heldout", "heldout_v2"), required=True)
     e.add_argument("--config", default=None)
     e.add_argument("--out", default=None)
     e.add_argument("--debug-thresholds", default=None)
